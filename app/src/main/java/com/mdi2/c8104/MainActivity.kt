@@ -58,7 +58,7 @@ fun TodoApp(){
     Scaffold(
         topBar = {
             TopAppBar(
-                title = {Text("To Do Task App")}
+                title = {Text("ToDo Task App")}
             )
         }
     ){
